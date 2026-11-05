@@ -141,3 +141,6 @@ workbench/fixtures/
 /aur_ci.pub
 /aur_known_hosts
 tmp_handoff.md
+
+# Agent-Formation : l'agent copié avant la construction de l'installateur
+/agent-bin/
