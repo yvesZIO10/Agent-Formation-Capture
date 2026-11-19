@@ -426,6 +426,12 @@
         // installer, plus an LGPL redistribution obligation, for a file no
         // shipped code opens.
         "filter": ["win32-*/*", "!win32-*/ffmpeg.exe"]
+      },
+      // Agent-Formation : l'agent Rust, copié dans agent-bin/ avant la construction. L'installateur
+      // le lance à l'ouverture de session et lui confie les liens agent-formation:// (build/agent-formation.nsh).
+      {
+        "from": "agent-bin",
+        "to": "agent"
       }
     ],
     // The D3D11 compositor addon deliberately does NOT travel through `files` into
@@ -446,7 +452,9 @@
   },
   "nsis": {
     "oneClick": false,
-    "allowToChangeInstallationDirectory": true
+    "allowToChangeInstallationDirectory": true,
+    "shortcutName": "Agent-Formation",
+    "include": "build/agent-formation.nsh"
   },
   // Microsoft Store packaging identity, from Partner Center's "Product identity" page
   // (Applications et jeux > OpenScreen > Product identity).

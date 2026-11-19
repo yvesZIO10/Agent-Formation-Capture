@@ -12,7 +12,8 @@ use windows::Win32::Graphics::Direct3D::{
     D3D_FEATURE_LEVEL_11_1,
 };
 use windows::Win32::Graphics::Direct3D11::{
-    D3D11CreateDevice, ID3D11Device, ID3D11DeviceContext, ID3D11Multithread,
+    D3D11CreateDevice, ID3D11Device, ID3D11DeviceContext, ID3D11Multithread, ID3D11VideoContext,
+    ID3D11VideoDevice,
     D3D11_CREATE_DEVICE_BGRA_SUPPORT, D3D11_CREATE_DEVICE_DEBUG, D3D11_CREATE_DEVICE_FLAG,
     D3D11_CREATE_DEVICE_VIDEO_SUPPORT, D3D11_SDK_VERSION,
 };
@@ -212,6 +213,20 @@ impl Gpu {
             let _prev = mt.SetMultithreadProtected(true);
             if !mt.GetMultithreadProtected().as_bool() {
                 bail!("SetMultithreadProtected(TRUE) n'a pas pris");
+            }
+        }
+
+        // Le Basic Render Driver (bac à sable, VM sans GPU) se crée en « matériel » avec
+        // VIDEO_SUPPORT mais n'a aucun décodeur : D3D11VA échouerait au milieu de l'export
+        // (hwdevice_ctx_init). Refusé ici, `create_auto` retombe sur le backend CPU.
+        if backend == Backend::Hardware {
+            let decodeurs = device
+                .cast::<ID3D11VideoDevice>()
+                .ok()
+                .filter(|_| context.cast::<ID3D11VideoContext>().is_ok())
+                .map_or(0, |video| unsafe { video.GetVideoDecoderProfileCount() });
+            if decodeurs == 0 {
+                bail!("adaptateur sans décodeur vidéo D3D11 (pilote d'affichage de base ?)");
             }
         }
 
