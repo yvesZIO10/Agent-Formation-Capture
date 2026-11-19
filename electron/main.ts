@@ -76,7 +76,6 @@ import { checkLatestRelease } from "./update-checker";
 import {
 	doNotTrack,
 	loadUsagePingState,
-	sendUsagePing,
 	setUsagePingEnabled,
 	USAGE_PING_INTERVAL_MS,
 } from "./usage-ping";
@@ -732,13 +731,7 @@ function persistUsagePingEnabled(enabled: boolean) {
 }
 
 function runUsagePing() {
-	void sendUsagePing(app.getPath("userData"), {
-		version: app.getVersion(),
-		os: process.platform,
-		arch: process.arch,
-		channel: getInstallChannel(),
-		surface: "app",
-	});
+	// Agent-Formation : aucun comptage d'usage ne quitte le poste.
 }
 
 async function downloadAndInstall(latestVersion: string) {
