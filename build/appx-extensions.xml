@@ -1,6 +1,8 @@
-
-        <uap5:Extension xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5" Category="windows.appExecutionAlias" Executable="app\Openscreen.exe" EntryPoint="Windows.FullTrustApplication">
-          <uap5:AppExecutionAlias>
-            <uap5:ExecutionAlias Alias="openscreen.exe" />
-          </uap5:AppExecutionAlias>
-        </uap5:Extension>
+<uap3:Extension xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3" Category="windows.protocol" Executable="app\resources\agent\agent-formation.exe" EntryPoint="Windows.FullTrustApplication">
+          <uap3:Protocol Name="agent-formation" Parameters="lien &quot;%1&quot;">
+            <uap:DisplayName>Agent-Formation</uap:DisplayName>
+          </uap3:Protocol>
+        </uap3:Extension>
+        <desktop:Extension xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10" Category="windows.startupTask" Executable="app\resources\agent\agent-formation.exe" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="AgentFormation" Enabled="true" DisplayName="Agent-Formation" />
+        </desktop:Extension>

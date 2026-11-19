@@ -457,42 +457,25 @@
     "include": "build/agent-formation.nsh"
   },
   // Microsoft Store packaging identity, from Partner Center's "Product identity" page
-  // (Applications et jeux > OpenScreen > Product identity).
+  // (Apps et jeux > Agent-Formation > Identité du produit). PROVISOIRE until the name is
+  // reserved there: the three values below are replaced by the ones that page shows
+  // (docs/EXPLOITATION.md of the platform, part 10).
   "appx": {
-    "identityName": "EtienneLescot.OpenScreen",
-    "publisher": "CN=03B0FC8C-2067-45D9-BE82-9F15CE264B4A",
-    "publisherDisplayName": "Etienne Lescot",
-    "applicationId": "Openscreen",
-    "displayName": "OpenScreen",
+    "identityName": "PROVISOIRE.AgentFormation",
+    "publisher": "CN=00000000-0000-0000-0000-000000000000",
+    "publisherDisplayName": "PROVISOIRE Agent-Formation",
+    "applicationId": "AgentFormation",
+    "displayName": "Agent-Formation",
     "backgroundColor": "transparent",
     "capabilities": ["runFullTrust", "microphone", "webcam"],
-    // `openscreen` on the PATH (%LOCALAPPDATA%\Microsoft\WindowsApps), so the CLI and
-    // `openscreen mcp` have a path that survives Store updates: the package's own folder
-    // is versioned. An execution alias needs Windows 10 1709 (16299); the app needs 1903.
+    // The agent of Agent-Formation, as the NSIS installer sets it (build/agent-formation.nsh):
+    // started at each session (a startup task, which Settings > Apps > Startup can turn off)
+    // and given the agent-formation:// links of the platform.
     "customExtensionsPath": "build/appx-extensions.xml",
     "minVersion": "10.0.18362.0",
-    // Mirrors SUPPORTED_LOCALES in src/i18n/config.ts. This list is what the Store
-    // shows as "supported languages" on the product page and what lets the listing
-    // surface in each language's Store search — declaring only en-US/fr-FR advertised
-    // 2 of the 15 languages the app actually ships. Bare tags (ar, es, ...) match every
-    // region of that language, which is what the renderer's locale resolution does too.
-    "languages": [
-      "en-US",
-      "fr-FR",
-      "ar",
-      "cs",
-      "de",
-      "es",
-      "it",
-      "ja-JP",
-      "ko-KR",
-      "pt-BR",
-      "ru",
-      "tr",
-      "vi",
-      "zh-CN",
-      "zh-TW"
-    ],
+    // The listing is written in French only (docs/EXPLOITATION.md of the platform): each
+    // language declared here asks Partner Center for a listing of its own.
+    "languages": ["fr-FR"],
     "showNameOnTiles": true
   }
 }
