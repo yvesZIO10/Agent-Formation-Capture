@@ -14,13 +14,14 @@
 !macroend
 
 !macro customInstall
-  WriteRegStr HKCU "Software\Classes\agent-formation" "" "URL:Agent-Formation"
+  WriteRegStr HKCU "Software\Classes\agent-formation" "" "URL:DemoBox"
   WriteRegStr HKCU "Software\Classes\agent-formation" "URL Protocol" ""
   WriteRegStr HKCU "Software\Classes\agent-formation\shell\open\command" "" '${AF_AGENT} lien "%1"'
   DeleteRegValue HKCU "Software\Microsoft\Windows\CurrentVersion\Run" "Agent-Formation"
   ; L'installateur est en 32 bits : sans cela, Windows chercherait conhost.exe dans SysWOW64, où il n'existe pas.
   ${DisableX64FSRedirection}
-  CreateShortCut "$SMSTARTUP\Agent-Formation.lnk" "$SYSDIR\conhost.exe" '--headless "$INSTDIR\resources\agent\agent-formation.exe" servir' "$INSTDIR\resources\agent\agent-formation.exe" 0 SW_SHOWMINIMIZED
+  Delete "$SMSTARTUP\Agent-Formation.lnk" ; Le nom d'avant DemoBox.
+  CreateShortCut "$SMSTARTUP\DemoBox.lnk" "$SYSDIR\conhost.exe" '--headless "$INSTDIR\resources\agent\agent-formation.exe" servir' "$INSTDIR\resources\agent\agent-formation.exe" 0 SW_SHOWMINIMIZED
   Exec '${AF_AGENT} servir'
   ${EnableX64FSRedirection}
 !macroend
@@ -30,4 +31,5 @@
   DeleteRegKey HKCU "Software\Classes\agent-formation"
   DeleteRegValue HKCU "Software\Microsoft\Windows\CurrentVersion\Run" "Agent-Formation"
   Delete "$SMSTARTUP\Agent-Formation.lnk"
+  Delete "$SMSTARTUP\DemoBox.lnk"
 !macroend

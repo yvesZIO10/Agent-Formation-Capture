@@ -89,10 +89,10 @@
 		background:
 			radial-gradient(
 				circle at 18% 0%,
-				rgba(52, 178, 123, 0.08),
+				rgba(250, 93, 25, 0.08),
 				transparent 30%
 			),
-			linear-gradient(180deg, #08090b 0%, #050606 100%);
+			linear-gradient(180deg, #0b0b0b 0%, #0b0b0b 100%);
 	}
 
 	.editor-main-deck {
@@ -117,7 +117,7 @@
 				rgba(255, 255, 255, 0.035),
 				rgba(255, 255, 255, 0.012)
 			),
-			#090a0c;
+			#0b0b0b;
 		border: 1px solid rgba(255, 255, 255, 0.075);
 		border-radius: 18px;
 		box-shadow:
@@ -129,7 +129,7 @@
 		border-radius: 16px;
 		background:
 			linear-gradient(180deg, rgba(18, 20, 24, 0.96), rgba(8, 9, 11, 0.98)),
-			#090a0c;
+			#0b0b0b;
 	}
 
 	.editor-resize-handle {
@@ -164,7 +164,7 @@
 	}
 
 	.editor-inspector-shell {
-		color: #d9e2ee;
+		color: #e0e0e0;
 	}
 
 	.editor-inspector-shell button,
@@ -174,7 +174,7 @@
 
 	.editor-inspector-shell button:focus-visible,
 	.editor-inspector-shell [role="button"]:focus-visible {
-		outline: 1px solid rgba(52, 178, 123, 0.68);
+		outline: 1px solid rgba(250, 93, 25, 0.68);
 		outline-offset: 2px;
 	}
 
@@ -185,7 +185,7 @@
 	}
 
 	.editor-inspector-shell [role="slider"] {
-		box-shadow: 0 0 0 4px rgba(52, 178, 123, 0.12);
+		box-shadow: 0 0 0 4px rgba(250, 93, 25, 0.12);
 	}
 
 	.editor-inspector-shell .editor-panel-section > h3 {
@@ -260,7 +260,7 @@
 	}
 
 	.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-		background: rgba(52, 178, 123, 0.55);
+		background: rgba(250, 93, 25, 0.55);
 		border: 3px solid transparent;
 		background-clip: content-box;
 	}
@@ -292,7 +292,7 @@
 		background: #fff;
 		transform: scale(1.15);
 		box-shadow: 0 3px 10px rgba(255, 255, 255, 0.5);
-		border-color: #34b27b;
+		border-color: #fa5d19;
 	}
 
 	input[type="range"]::-webkit-slider-thumb:active {
@@ -314,7 +314,7 @@
 		background: #fff;
 		transform: scale(1.15);
 		box-shadow: 0 3px 10px rgba(255, 255, 255, 0.5);
-		border-color: #34b27b;
+		border-color: #fa5d19;
 	}
 
 	input[type="range"]::-moz-range-thumb:active {

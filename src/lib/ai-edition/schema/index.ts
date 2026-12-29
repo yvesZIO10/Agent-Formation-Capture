@@ -412,7 +412,7 @@ export const figureDataSchema = z
 		arrowDirection: z
 			.enum(["up", "down", "left", "right", "up-right", "up-left", "down-right", "down-left"])
 			.default("right"),
-		color: z.string().default("#34B27B"),
+		color: z.string().default("#fa5d19"),
 		strokeWidth: z.number().nonnegative().default(4),
 	})
 	.optional();

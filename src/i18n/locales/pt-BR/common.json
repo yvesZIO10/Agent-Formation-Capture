@@ -40,9 +40,9 @@
 		"zoomOut": "Diminuir Zoom",
 		"toggleFullScreen": "Tela Cheia",
 		"recordingStatus": "Gravando: {{source}}",
-		"about": "Sobre o OpenScreen",
+		"about": "Sobre o DemoBox",
 		"services": "Serviços",
-		"hide": "Ocultar OpenScreen",
+		"hide": "Ocultar DemoBox",
 		"hideOthers": "Ocultar Outros",
 		"unhide": "Mostrar Todos",
 		"saveDiagnostics": "Salvar Diagnósticos",
@@ -51,11 +51,11 @@
 		"closeNotification": "Fechar a notificação"
 	},
 	"updates": {
-		"available": "O OpenScreen {{latestVersion}} está disponível. Você está usando a versão {{currentVersion}}.",
-		"current": "O OpenScreen está atualizado ({{currentVersion}}).",
-		"readyToInstall": "O OpenScreen {{latestVersion}} foi baixado. Reinicie para concluir a instalação.",
+		"available": "O DemoBox {{latestVersion}} está disponível. Você está usando a versão {{currentVersion}}.",
+		"current": "O DemoBox está atualizado ({{currentVersion}}).",
+		"readyToInstall": "O DemoBox {{latestVersion}} foi baixado. Reinicie para concluir a instalação.",
 		"blockedRecording": "Conclua a gravação antes de instalar a atualização.",
-		"blockedLocation": "Mova o OpenScreen para a pasta Aplicativos antes de atualizar.",
+		"blockedLocation": "Mova o DemoBox para a pasta Aplicativos antes de atualizar.",
 		"failed": "Não foi possível verificar atualizações.",
 		"downloadFailed": "Não foi possível baixar a atualização."
 	},

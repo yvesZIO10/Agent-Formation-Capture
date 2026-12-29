@@ -13,7 +13,6 @@ import {
 	RefreshCw,
 	Save,
 	Sparkles,
-	Star,
 	Sun,
 	Undo2,
 } from "lucide-react";
@@ -402,13 +401,13 @@ function AppMenu({ actions }: { actions: TopBarActions }) {
 				className={`${styles.brand} ${styles.brandBtn}`}
 				aria-haspopup="menu"
 				aria-expanded={open}
-				aria-label="OpenScreen"
+				aria-label="DemoBox"
 				onClick={() => setOpen((v) => !v)}
 			>
 				{/* Decorative: the wordmark beside it already names the app — and, being the
 				    button's only text, is also its accessible name. */}
 				<img src={logoMark} alt="" draggable={false} />
-				<span className={styles.name}>OpenScreen</span>
+				<span className={styles.name}>DemoBox</span>
 				<ChevronDown size={13} className={styles.brandChevron} aria-hidden />
 			</button>
 			{open ? (
@@ -534,24 +533,6 @@ function AppMenu({ actions }: { actions: TopBarActions }) {
 						<Info size={15} />
 						{tCommon("actions.about")}
 						{version ? <span className={styles.appMenuVersion}>{version}</span> : null}
-					</button>
-					{/* The permanent way to reach the repo, as opposed to the one-time ask after an
-					    export. Unconditional: unlike the update check above, a link to the repo root
-					    is safe on every channel, the Store included. Main opens the URL, so this row
-					    and the export prompt can never point at different pages. */}
-					<button
-						type="button"
-						role="menuitem"
-						className={styles.appMenuRow}
-						data-testid="app-menu-star-on-github"
-						onClick={run(() => {
-							void window.electronAPI
-								?.openRepoPage?.()
-								.catch((err) => console.warn("[star] could not open the repo page:", err));
-						})}
-					>
-						<Star size={15} />
-						{tCommon("actions.starOnGithub")}
 					</button>
 				</div>
 			) : null}

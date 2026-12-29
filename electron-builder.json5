@@ -3,7 +3,7 @@
   "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
   "appId": "com.agentformation.capture",
   "asar": true,
-  "productName": "Agent-Formation Capture",
+  "productName": "DemoBox Capture",
   // There is deliberately no `electronVersion` here. electron-builder needs an EXACT
   // version because it downloads the binaries for one release, and it takes that from
   // package.json's `electron` devDependency, which is pinned without a caret for this
@@ -453,7 +453,7 @@
   "nsis": {
     "oneClick": false,
     "allowToChangeInstallationDirectory": true,
-    "shortcutName": "Agent-Formation",
+    "shortcutName": "DemoBox",
     "include": "build/agent-formation.nsh"
   },
   // Microsoft Store packaging identity, from Partner Center's "Product identity" page
@@ -465,7 +465,7 @@
     "publisher": "CN=00000000-0000-0000-0000-000000000000",
     "publisherDisplayName": "PROVISOIRE Agent-Formation",
     "applicationId": "AgentFormation",
-    "displayName": "Agent-Formation",
+    "displayName": "DemoBox",
     "backgroundColor": "transparent",
     "capabilities": ["runFullTrust", "microphone", "webcam"],
     // The agent of Agent-Formation, as the NSIS installer sets it (build/agent-formation.nsh):

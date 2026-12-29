@@ -2202,7 +2202,7 @@ describe("buildSceneDescription.annotations", () => {
 		);
 		expect(scene.annotations[0].figure).toEqual({
 			direction: "right",
-			color: "#34B27B",
+			color: "#fa5d19",
 			strokeWidth: 4,
 		});
 		expect(scene.annotations[0].text).toBeUndefined();
