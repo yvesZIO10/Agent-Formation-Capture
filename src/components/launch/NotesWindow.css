@@ -6,8 +6,8 @@
 	width: 100%;
 	outline: none;
 	overflow-y: auto;
-	color: #111827;
-	caret-color: #111827;
+	color: #0b0b0b;
+	caret-color: #0b0b0b;
 }
 
 .notes-teleprompter-content[data-mirrored="true"] {
@@ -102,13 +102,13 @@
 .tiptap code {
 	background-color: #ede9fe;
 	border-radius: 0.4rem;
-	color: #111827;
+	color: #0b0b0b;
 	font-size: 0.85em;
 	padding: 0.25em 0.3em;
 }
 
 .tiptap pre {
-	background: #111827;
+	background: #0b0b0b;
 	border-radius: 0.5rem;
 	color: #ffffff;
 	font-family: "JetBrainsMono", monospace;
@@ -124,13 +124,13 @@
 }
 
 .tiptap blockquote {
-	border-left: 3px solid #d1d5db;
+	border-left: 3px solid #d1d1d1;
 	margin: 1.5em 0;
 	padding-left: 1em;
 }
 
 .tiptap hr {
 	border: none;
-	border-top: 1px solid #e5e7eb;
+	border-top: 1px solid #e6e6e6;
 	margin: 2em 0;
 }

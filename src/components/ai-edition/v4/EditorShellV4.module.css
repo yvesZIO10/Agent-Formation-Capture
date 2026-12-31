@@ -107,9 +107,9 @@
 	user-select: none;
 }
 .brand .name {
-	font-size: 15px;
-	font-weight: 600;
-	letter-spacing: -0.015em;
+	font-family: "Newsreader Variable", Georgia, serif;
+	font-size: 18px;
+	font-weight: 500;
 	color: var(--fg-emphasis);
 }
 /* The brand doubles as the app-menu trigger, so it has to read as a button on hover without
@@ -876,7 +876,7 @@
 	max-width: 720px;
 	aspect-ratio: 16 / 9;
 	margin: 0;
-	background: linear-gradient(135deg, #1a1c22, #0e0f14);
+	background: linear-gradient(135deg, #1c1c1c, #111111);
 	border-radius: 16px;
 	box-shadow: 0 40px 90px -30px rgba(0, 0, 0, 0.75), 0 12px 28px -12px rgba(0, 0, 0, 0.5),
 		inset 0 0 0 1px rgba(255, 255, 255, 0.09);
@@ -1256,7 +1256,7 @@
 	aspect-ratio: 16 / 10.5;
 	display: grid;
 	place-items: center;
-	background: #0a0c10;
+	background: #0b0b0b;
 	color: var(--muted);
 	overflow: hidden;
 }
@@ -1630,7 +1630,7 @@
 	border: 1px solid transparent;
 	background: linear-gradient(180deg, color-mix(in oklab, var(--_c) 72%, white), var(--_c)) border-box;
 	box-shadow: 0 2px 6px color-mix(in oklab, var(--_c) var(--candy-glow), transparent);
-	color: #0b1220;
+	color: #0b0b0b;
 	font-size: 12px;
 	font-weight: 600;
 	white-space: nowrap;
@@ -2010,7 +2010,7 @@
 .tlClipDuration {
 	font: 500 12px/1.2 var(--font-body);
 	font-variant-numeric: tabular-nums;
-	color: #0b1220;
+	color: #0b0b0b;
 	white-space: nowrap;
 	flex-shrink: 0;
 }

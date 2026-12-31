@@ -1408,10 +1408,8 @@ appReady?.then(async () => {
 				successfulExports,
 				dismissed,
 				recording: isRecording,
-				// Every handler in this file is registered inside `appReady`, which the CLI boot
-				// path never reaches, so this is the second lock on a shut door — see the note on
-				// `headless` in star-prompt.ts.
-				headless: cliCommand !== null,
+				// DemoBox : jamais proposé, le client n'a rien à faire du dépôt GitHub d'origine.
+				headless: true,
 			}),
 			// Drives which links the prompt shows. A Store copy must not be pointed at Releases
 			// or at an .exe, so it is offered the repo root and the Store's own review page.

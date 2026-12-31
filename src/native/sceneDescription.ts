@@ -1635,7 +1635,7 @@ export function buildSceneDescription(
 						...base,
 						figure: {
 							direction: figure?.arrowDirection ?? "right",
-							color: figure?.color ?? "#34B27B",
+							color: figure?.color ?? "#fa5d19",
 							strokeWidth: figure?.strokeWidth ?? 4,
 						},
 					};
